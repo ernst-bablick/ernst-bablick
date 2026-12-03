@@ -16,7 +16,7 @@ SKIP_CATEGORIES = {"Kitchen"}
 
 
 def posts(feed_xml, site, count):
-    """Return the newest posts of the feed as Markdown list lines."""
+    """Return the newest posts of the feed as rows of a Markdown table."""
     lines = []
     for item in ET.fromstring(feed_xml).iter("item"):
         if SKIP_CATEGORIES & {c.text for c in item.findall("category")}:
@@ -25,9 +25,10 @@ def posts(feed_xml, site, count):
         link = (item.findtext("link") or "").strip()
         if not title or not link.startswith(site):
             continue
-        title = re.sub(r"([\\\[\]<>*_`])", r"\\\1", title)
+        title = re.sub(r"([\\\[\]<>*_`|])", r"\\\1", title)
         date = parsedate_to_datetime(item.findtext("pubDate")).date().isoformat()
-        lines.append(f"- {date} — [{title}]({link})")
+        date = date.replace("-", "&#8209;")  # non-breaking hyphen: the date stays on one line
+        lines.append(f"| {date} | [{title}]({link}) |")
     return lines[:count]
 
 
@@ -46,7 +47,8 @@ def main():
             sys.exit(f"{name}: no posts in the feed, README.md left unchanged")
         head, rest = readme.split(start, 1)
         tail = rest.split(end, 1)[1]
-        readme = head + start + "\n" + "\n".join(lines) + "\n" + end + tail
+        table = "\n".join(["", "| Date | Title |", "|:--|:--|", *lines, ""])
+        readme = head + start + "\n" + table + "\n" + end + tail
     with open("README.md", "w", encoding="utf-8") as f:
         f.write(readme)
 
