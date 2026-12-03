@@ -15,3 +15,10 @@ I write about clusters, C++ and everything in between at [bablick.de](https://ba
 <!-- BLOG-POSTS:END -->
 
 [All posts](https://bablick.de)
+
+## News from HPC-Gridware
+
+<!-- HPC-GRIDWARE:START -->
+<!-- HPC-GRIDWARE:END -->
+
+[All news](https://hpc-gridware.com/blog/)
