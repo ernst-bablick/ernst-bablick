@@ -19,6 +19,9 @@ I write about clusters, C++ and everything in between at [bablick.de](https://ba
 ## News from HPC-Gridware
 
 <!-- HPC-GRIDWARE:START -->
+- 2026-11-26 — [Open Cluster Scheduler and Gridware Cluster Scheduler 9.1.8: Live Cluster State in Qontrol, TLS with OpenSSL 4, and Memory Limits That Mean What They Say](https://hpc-gridware.com/open-cluster-scheduler-and-gridware-cluster-scheduler-9-1-8-live-cluster-state-in-qontrol-tls-with-openssl-4-and-memory-limits-that-mean-what-they-say/)
+- 2026-11-10 — [Test-Time Compute Orchestration: Applying Business Policies to AI Agents](https://hpc-gridware.com/test-time-compute-orchestration-applying-business-policies-to-ai-agents/)
+- 2026-10-20 — [Open Cluster Scheduler and Gridware Cluster Scheduler 9.1.7: Slurm Compatibility Out of the Box, Hosts That Join on Their Own, and Configuration Snapshots in Qontrol](https://hpc-gridware.com/open-cluster-scheduler-and-gridware-cluster-scheduler-9-1-7-slurm-compatibility-out-of-the-box-hosts-that-join-on-their-own-and-configuration-snapshots-in-qontrol/)
 <!-- HPC-GRIDWARE:END -->
 
 [All news](https://hpc-gridware.com/blog/)
