@@ -33,3 +33,7 @@ I write about clusters, C++ and everything in between at [bablick.de](https://ba
 <!-- HPC-GRIDWARE:END -->
 
 [All news](https://hpc-gridware.com/blog/)
+
+## Encrypted mail
+
+OpenPGP fingerprint: `07ED 0230 F564 A10D 1786 BEB4 1DC3 3932 519E 93CD`
