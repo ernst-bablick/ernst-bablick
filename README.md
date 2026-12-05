@@ -10,11 +10,11 @@ I write about clusters, C++ and everything in between at [bablick.de](https://ba
 
 | Date | Title |
 |:--|:--|
+| 2026&#8209;12&#8209;04 | [CULL to TOM: A Reference for Developers](https://bablick.de/cull-to-tom-developer-reference/) |
 | 2026&#8209;12&#8209;01 | [Working With TOM: Lists, Lookups, Selections and Sorting](https://bablick.de/type-safe-cpp-api-cull-to-tom/) |
 | 2026&#8209;11&#8209;26 | [Forms That Can’t Be Filled In Wrong: From CULL to a Typed Object Model](https://bablick.de/cpp20-concepts-consteval-compile-time-type-safety/) |
 | 2026&#8209;11&#8209;24 | [Cleaning Out the Registry: Making a 30-Year-Old Data Layer Fast](https://bablick.de/grid-engine-qmaster-performance/) |
 | 2026&#8209;09&#8209;20 | [Configuration as Code: Bulk Operations and JSON Output in qconf](https://bablick.de/configuration-as-code-qconf-bulk-operations-json/) |
-| 2025&#8209;10&#8209;30 | [How Binding Order and Range Shape Job Placement in Gridware Cluster Scheduler](https://bablick.de/how-binding-order-and-range-shape-job-placement-in-gridware-cluster-scheduler/) |
 
 <!-- BLOG-POSTS:END -->
 
