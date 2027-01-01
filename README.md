@@ -10,11 +10,11 @@ I write about clusters, C++ and everything in between at [bablick.de](https://ba
 
 | Date | Title |
 |:--|:--|
+| 2027&#8209;01&#8209;01 | [Tickets, Shares and Urgency: How GCS Decides Who Runs Next](https://bablick.de/grid-engine-scheduling-policies/) |
 | 2026&#8209;12&#8209;28 | [One Cluster, Many Users: What a Workload Manager Does](https://bablick.de/what-is-a-workload-manager/) |
 | 2026&#8209;12&#8209;27 | [One Share Tree, Ten Thousand Users: Scaling Fair Share in the qmaster](https://bablick.de/grid-engine-share-tree-scaling/) |
 | 2026&#8209;12&#8209;04 | [CULL to TOM: A Reference for Developers](https://bablick.de/cull-to-tom-developer-reference/) |
 | 2026&#8209;12&#8209;01 | [Working With TOM: Lists, Lookups, Selections and Sorting](https://bablick.de/type-safe-cpp-api-cull-to-tom/) |
-| 2026&#8209;11&#8209;26 | [Forms That Can’t Be Filled In Wrong: From CULL to a Typed Object Model](https://bablick.de/cpp20-concepts-consteval-compile-time-type-safety/) |
 
 <!-- BLOG-POSTS:END -->
 
